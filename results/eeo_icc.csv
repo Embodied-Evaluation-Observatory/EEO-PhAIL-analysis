@@ -1,0 +1,6 @@
+benchmark,n_attempts,n_cells,rho,rho_defined,mean_cell_size,deff_at_mean_size,n_eff_at_mean_size,deff_J20,n_eff_J20,p_hat
+datacenterbench,270,90,0.4258,True,3.0,1.85,1.62,9.09,2.2,0.2111
+robodojo-rc-coding-agent,360,18,0.3843,True,20.0,8.3,2.41,8.3,2.41,0.7917
+robodojo-rc-tier-1,2391,108,0.564,True,22.12,12.91,1.71,11.72,1.71,0.128
+simple-tasks,220,7,0.5308,True,29.7,16.23,1.83,11.09,1.8,0.3136
+six-easy-tasks-v1,72,12,0.0,False,6.0,1.0,6.0,1.0,20.0,0.0

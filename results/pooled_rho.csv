@@ -1,0 +1,4 @@
+kind,tau,rho,clusters,units,mean_cluster
+cells-as-clusters (item clock),30,0.041786427244154455,16,4432,276.30276774969917
+cells-as-clusters (item clock),60,0.07992385910705181,16,4432,276.30276774969917
+cells-as-clusters (item clock),120,0.1079819749280367,16,4432,276.30276774969917

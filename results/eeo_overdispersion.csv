@@ -1,0 +1,6 @@
+benchmark,n_attempts,cells,rho_pooled,X2_common,df_common,X2_within,df_within,disp_ratio_common,disp_ratio_within,p_within_below_05
+datacenterbench,270,90,0.426,165.9,180,78.0,52,0.92,1.5,False
+robodojo-rc-coding-agent,360,18,0.384,144.5,342,220.0,209,0.42,1.05,True
+robodojo-rc-tier-1,2391,108,0.564,1389.7,2283,920.0,879,0.61,1.05,True
+simple-tasks,220,7,0.531,108.6,213,200.0,194,0.51,1.03,True
+six-easy-tasks-v1,72,12,0.0,0.0,60,0.0,0,0.0,,False

@@ -1,0 +1,501 @@
+task,policy,setting,success_pct,n
+Adjust Bottle,RDT,Easy,81,100
+Adjust Bottle,RDT,Hard,75,100
+Adjust Bottle,Pi0,Easy,90,100
+Adjust Bottle,Pi0,Hard,56,100
+Adjust Bottle,ACT,Easy,97,100
+Adjust Bottle,ACT,Hard,23,100
+Adjust Bottle,DP,Easy,97,100
+Adjust Bottle,DP,Hard,0,100
+Adjust Bottle,DP3,Easy,99,100
+Adjust Bottle,DP3,Hard,3,100
+Beat Block Hammer,RDT,Easy,77,100
+Beat Block Hammer,RDT,Hard,37,100
+Beat Block Hammer,Pi0,Easy,43,100
+Beat Block Hammer,Pi0,Hard,21,100
+Beat Block Hammer,ACT,Easy,56,100
+Beat Block Hammer,ACT,Hard,3,100
+Beat Block Hammer,DP,Easy,42,100
+Beat Block Hammer,DP,Hard,0,100
+Beat Block Hammer,DP3,Easy,72,100
+Beat Block Hammer,DP3,Hard,8,100
+Blocks Ranking RGB,RDT,Easy,3,100
+Blocks Ranking RGB,RDT,Hard,0,100
+Blocks Ranking RGB,Pi0,Easy,19,100
+Blocks Ranking RGB,Pi0,Hard,5,100
+Blocks Ranking RGB,ACT,Easy,1,100
+Blocks Ranking RGB,ACT,Hard,0,100
+Blocks Ranking RGB,DP,Easy,0,100
+Blocks Ranking RGB,DP,Hard,0,100
+Blocks Ranking RGB,DP3,Easy,3,100
+Blocks Ranking RGB,DP3,Hard,0,100
+Blocks Ranking Size,RDT,Easy,0,100
+Blocks Ranking Size,RDT,Hard,0,100
+Blocks Ranking Size,Pi0,Easy,7,100
+Blocks Ranking Size,Pi0,Hard,1,100
+Blocks Ranking Size,ACT,Easy,0,100
+Blocks Ranking Size,ACT,Hard,0,100
+Blocks Ranking Size,DP,Easy,1,100
+Blocks Ranking Size,DP,Hard,0,100
+Blocks Ranking Size,DP3,Easy,2,100
+Blocks Ranking Size,DP3,Hard,0,100
+Click Alarmclock,RDT,Easy,61,100
+Click Alarmclock,RDT,Hard,12,100
+Click Alarmclock,Pi0,Easy,63,100
+Click Alarmclock,Pi0,Hard,11,100
+Click Alarmclock,ACT,Easy,32,100
+Click Alarmclock,ACT,Hard,4,100
+Click Alarmclock,DP,Easy,61,100
+Click Alarmclock,DP,Hard,5,100
+Click Alarmclock,DP3,Easy,77,100
+Click Alarmclock,DP3,Hard,14,100
+Click Bell,RDT,Easy,80,100
+Click Bell,RDT,Hard,9,100
+Click Bell,Pi0,Easy,44,100
+Click Bell,Pi0,Hard,3,100
+Click Bell,ACT,Easy,58,100
+Click Bell,ACT,Hard,3,100
+Click Bell,DP,Easy,54,100
+Click Bell,DP,Hard,0,100
+Click Bell,DP3,Easy,90,100
+Click Bell,DP3,Hard,0,100
+Dump Bin Bigbin,RDT,Easy,64,100
+Dump Bin Bigbin,RDT,Hard,32,100
+Dump Bin Bigbin,Pi0,Easy,83,100
+Dump Bin Bigbin,Pi0,Hard,24,100
+Dump Bin Bigbin,ACT,Easy,68,100
+Dump Bin Bigbin,ACT,Hard,1,100
+Dump Bin Bigbin,DP,Easy,49,100
+Dump Bin Bigbin,DP,Hard,0,100
+Dump Bin Bigbin,DP3,Easy,85,100
+Dump Bin Bigbin,DP3,Hard,53,100
+Grab Roller,RDT,Easy,74,100
+Grab Roller,RDT,Hard,43,100
+Grab Roller,Pi0,Easy,96,100
+Grab Roller,Pi0,Hard,80,100
+Grab Roller,ACT,Easy,94,100
+Grab Roller,ACT,Hard,25,100
+Grab Roller,DP,Easy,98,100
+Grab Roller,DP,Hard,0,100
+Grab Roller,DP3,Easy,98,100
+Grab Roller,DP3,Hard,2,100
+Handover Block,RDT,Easy,45,100
+Handover Block,RDT,Hard,14,100
+Handover Block,Pi0,Easy,45,100
+Handover Block,Pi0,Hard,8,100
+Handover Block,ACT,Easy,42,100
+Handover Block,ACT,Hard,0,100
+Handover Block,DP,Easy,10,100
+Handover Block,DP,Hard,0,100
+Handover Block,DP3,Easy,70,100
+Handover Block,DP3,Hard,0,100
+Handover Mic,RDT,Easy,90,100
+Handover Mic,RDT,Hard,31,100
+Handover Mic,Pi0,Easy,98,100
+Handover Mic,Pi0,Hard,13,100
+Handover Mic,ACT,Easy,85,100
+Handover Mic,ACT,Hard,0,100
+Handover Mic,DP,Easy,53,100
+Handover Mic,DP,Hard,0,100
+Handover Mic,DP3,Easy,100,100
+Handover Mic,DP3,Hard,3,100
+Hanging Mug,RDT,Easy,23,100
+Hanging Mug,RDT,Hard,16,100
+Hanging Mug,Pi0,Easy,11,100
+Hanging Mug,Pi0,Hard,3,100
+Hanging Mug,ACT,Easy,7,100
+Hanging Mug,ACT,Hard,0,100
+Hanging Mug,DP,Easy,8,100
+Hanging Mug,DP,Hard,0,100
+Hanging Mug,DP3,Easy,17,100
+Hanging Mug,DP3,Hard,1,100
+Lift Pot,RDT,Easy,72,100
+Lift Pot,RDT,Hard,9,100
+Lift Pot,Pi0,Easy,84,100
+Lift Pot,Pi0,Hard,36,100
+Lift Pot,ACT,Easy,88,100
+Lift Pot,ACT,Hard,0,100
+Lift Pot,DP,Easy,39,100
+Lift Pot,DP,Hard,0,100
+Lift Pot,DP3,Easy,97,100
+Lift Pot,DP3,Hard,0,100
+Move Can Pot,RDT,Easy,25,100
+Move Can Pot,RDT,Hard,12,100
+Move Can Pot,Pi0,Easy,58,100
+Move Can Pot,Pi0,Hard,21,100
+Move Can Pot,ACT,Easy,22,100
+Move Can Pot,ACT,Hard,4,100
+Move Can Pot,DP,Easy,39,100
+Move Can Pot,DP,Hard,0,100
+Move Can Pot,DP3,Easy,70,100
+Move Can Pot,DP3,Hard,6,100
+Move Pillbottle Pad,RDT,Easy,8,100
+Move Pillbottle Pad,RDT,Hard,0,100
+Move Pillbottle Pad,Pi0,Easy,21,100
+Move Pillbottle Pad,Pi0,Hard,1,100
+Move Pillbottle Pad,ACT,Easy,0,100
+Move Pillbottle Pad,ACT,Hard,0,100
+Move Pillbottle Pad,DP,Easy,1,100
+Move Pillbottle Pad,DP,Hard,0,100
+Move Pillbottle Pad,DP3,Easy,41,100
+Move Pillbottle Pad,DP3,Hard,0,100
+Move Playingcard Away,RDT,Easy,43,100
+Move Playingcard Away,RDT,Hard,11,100
+Move Playingcard Away,Pi0,Easy,53,100
+Move Playingcard Away,Pi0,Hard,22,100
+Move Playingcard Away,ACT,Easy,36,100
+Move Playingcard Away,ACT,Hard,0,100
+Move Playingcard Away,DP,Easy,47,100
+Move Playingcard Away,DP,Hard,0,100
+Move Playingcard Away,DP3,Easy,68,100
+Move Playingcard Away,DP3,Hard,3,100
+Move Stapler Pad,RDT,Easy,2,100
+Move Stapler Pad,RDT,Hard,0,100
+Move Stapler Pad,Pi0,Easy,0,100
+Move Stapler Pad,Pi0,Hard,2,100
+Move Stapler Pad,ACT,Easy,0,100
+Move Stapler Pad,ACT,Hard,0,100
+Move Stapler Pad,DP,Easy,1,100
+Move Stapler Pad,DP,Hard,0,100
+Move Stapler Pad,DP3,Easy,12,100
+Move Stapler Pad,DP3,Hard,0,100
+Open Laptop,RDT,Easy,59,100
+Open Laptop,RDT,Hard,32,100
+Open Laptop,Pi0,Easy,85,100
+Open Laptop,Pi0,Hard,46,100
+Open Laptop,ACT,Easy,56,100
+Open Laptop,ACT,Hard,0,100
+Open Laptop,DP,Easy,49,100
+Open Laptop,DP,Hard,0,100
+Open Laptop,DP3,Easy,82,100
+Open Laptop,DP3,Hard,7,100
+Open Microwave,RDT,Easy,37,100
+Open Microwave,RDT,Hard,20,100
+Open Microwave,Pi0,Easy,80,100
+Open Microwave,Pi0,Hard,50,100
+Open Microwave,ACT,Easy,86,100
+Open Microwave,ACT,Hard,0,100
+Open Microwave,DP,Easy,5,100
+Open Microwave,DP,Hard,0,100
+Open Microwave,DP3,Easy,61,100
+Open Microwave,DP3,Hard,22,100
+Pick Diverse Bottles,RDT,Easy,2,100
+Pick Diverse Bottles,RDT,Hard,0,100
+Pick Diverse Bottles,Pi0,Easy,27,100
+Pick Diverse Bottles,Pi0,Hard,6,100
+Pick Diverse Bottles,ACT,Easy,7,100
+Pick Diverse Bottles,ACT,Hard,0,100
+Pick Diverse Bottles,DP,Easy,6,100
+Pick Diverse Bottles,DP,Hard,0,100
+Pick Diverse Bottles,DP3,Easy,52,100
+Pick Diverse Bottles,DP3,Hard,1,100
+Pick Dual Bottles,RDT,Easy,42,100
+Pick Dual Bottles,RDT,Hard,13,100
+Pick Dual Bottles,Pi0,Easy,57,100
+Pick Dual Bottles,Pi0,Hard,12,100
+Pick Dual Bottles,ACT,Easy,31,100
+Pick Dual Bottles,ACT,Hard,0,100
+Pick Dual Bottles,DP,Easy,24,100
+Pick Dual Bottles,DP,Hard,0,100
+Pick Dual Bottles,DP3,Easy,60,100
+Pick Dual Bottles,DP3,Hard,1,100
+Place A2B Left,RDT,Easy,3,100
+Place A2B Left,RDT,Hard,1,100
+Place A2B Left,Pi0,Easy,31,100
+Place A2B Left,Pi0,Hard,1,100
+Place A2B Left,ACT,Easy,1,100
+Place A2B Left,ACT,Hard,0,100
+Place A2B Left,DP,Easy,2,100
+Place A2B Left,DP,Hard,0,100
+Place A2B Left,DP3,Easy,46,100
+Place A2B Left,DP3,Hard,2,100
+Place A2B Right,RDT,Easy,1,100
+Place A2B Right,RDT,Hard,1,100
+Place A2B Right,Pi0,Easy,27,100
+Place A2B Right,Pi0,Hard,6,100
+Place A2B Right,ACT,Easy,0,100
+Place A2B Right,ACT,Hard,0,100
+Place A2B Right,DP,Easy,13,100
+Place A2B Right,DP,Hard,0,100
+Place A2B Right,DP3,Easy,49,100
+Place A2B Right,DP3,Hard,0,100
+Place Bread Basket,RDT,Easy,10,100
+Place Bread Basket,RDT,Hard,2,100
+Place Bread Basket,Pi0,Easy,17,100
+Place Bread Basket,Pi0,Hard,4,100
+Place Bread Basket,ACT,Easy,6,100
+Place Bread Basket,ACT,Hard,0,100
+Place Bread Basket,DP,Easy,14,100
+Place Bread Basket,DP,Hard,0,100
+Place Bread Basket,DP3,Easy,26,100
+Place Bread Basket,DP3,Hard,1,100
+Place Bread Skillet,RDT,Easy,5,100
+Place Bread Skillet,RDT,Hard,1,100
+Place Bread Skillet,Pi0,Easy,23,100
+Place Bread Skillet,Pi0,Hard,1,100
+Place Bread Skillet,ACT,Easy,7,100
+Place Bread Skillet,ACT,Hard,0,100
+Place Bread Skillet,DP,Easy,11,100
+Place Bread Skillet,DP,Hard,0,100
+Place Bread Skillet,DP3,Easy,19,100
+Place Bread Skillet,DP3,Hard,0,100
+Place Burger Fries,RDT,Easy,50,100
+Place Burger Fries,RDT,Hard,27,100
+Place Burger Fries,Pi0,Easy,80,100
+Place Burger Fries,Pi0,Hard,4,100
+Place Burger Fries,ACT,Easy,49,100
+Place Burger Fries,ACT,Hard,0,100
+Place Burger Fries,DP,Easy,72,100
+Place Burger Fries,DP,Hard,0,100
+Place Burger Fries,DP3,Easy,72,100
+Place Burger Fries,DP3,Hard,18,100
+Place Can Basket,RDT,Easy,19,100
+Place Can Basket,RDT,Hard,6,100
+Place Can Basket,Pi0,Easy,41,100
+Place Can Basket,Pi0,Hard,5,100
+Place Can Basket,ACT,Easy,1,100
+Place Can Basket,ACT,Hard,0,100
+Place Can Basket,DP,Easy,18,100
+Place Can Basket,DP,Hard,0,100
+Place Can Basket,DP3,Easy,67,100
+Place Can Basket,DP3,Hard,2,100
+Place Cans Plasticbox,RDT,Easy,6,100
+Place Cans Plasticbox,RDT,Hard,5,100
+Place Cans Plasticbox,Pi0,Easy,34,100
+Place Cans Plasticbox,Pi0,Hard,2,100
+Place Cans Plasticbox,ACT,Easy,16,100
+Place Cans Plasticbox,ACT,Hard,0,100
+Place Cans Plasticbox,DP,Easy,40,100
+Place Cans Plasticbox,DP,Hard,0,100
+Place Cans Plasticbox,DP3,Easy,48,100
+Place Cans Plasticbox,DP3,Hard,3,100
+Place Container Plate,RDT,Easy,78,100
+Place Container Plate,RDT,Hard,17,100
+Place Container Plate,Pi0,Easy,88,100
+Place Container Plate,Pi0,Hard,45,100
+Place Container Plate,ACT,Easy,72,100
+Place Container Plate,ACT,Hard,1,100
+Place Container Plate,DP,Easy,41,100
+Place Container Plate,DP,Hard,0,100
+Place Container Plate,DP3,Easy,86,100
+Place Container Plate,DP3,Hard,1,100
+Place Dual Shoes,RDT,Easy,4,100
+Place Dual Shoes,RDT,Hard,4,100
+Place Dual Shoes,Pi0,Easy,15,100
+Place Dual Shoes,Pi0,Hard,0,100
+Place Dual Shoes,ACT,Easy,9,100
+Place Dual Shoes,ACT,Hard,0,100
+Place Dual Shoes,DP,Easy,8,100
+Place Dual Shoes,DP,Hard,0,100
+Place Dual Shoes,DP3,Easy,13,100
+Place Dual Shoes,DP3,Hard,0,100
+Place Empty Cup,RDT,Easy,56,100
+Place Empty Cup,RDT,Hard,7,100
+Place Empty Cup,Pi0,Easy,37,100
+Place Empty Cup,Pi0,Hard,11,100
+Place Empty Cup,ACT,Easy,61,100
+Place Empty Cup,ACT,Hard,0,100
+Place Empty Cup,DP,Easy,37,100
+Place Empty Cup,DP,Hard,0,100
+Place Empty Cup,DP3,Easy,65,100
+Place Empty Cup,DP3,Hard,1,100
+Place Fan,RDT,Easy,12,100
+Place Fan,RDT,Hard,2,100
+Place Fan,Pi0,Easy,20,100
+Place Fan,Pi0,Hard,10,100
+Place Fan,ACT,Easy,1,100
+Place Fan,ACT,Hard,0,100
+Place Fan,DP,Easy,3,100
+Place Fan,DP,Hard,0,100
+Place Fan,DP3,Easy,36,100
+Place Fan,DP3,Hard,1,100
+Place Mouse Pad,RDT,Easy,1,100
+Place Mouse Pad,RDT,Hard,0,100
+Place Mouse Pad,Pi0,Easy,7,100
+Place Mouse Pad,Pi0,Hard,1,100
+Place Mouse Pad,ACT,Easy,0,100
+Place Mouse Pad,ACT,Hard,0,100
+Place Mouse Pad,DP,Easy,0,100
+Place Mouse Pad,DP,Hard,0,100
+Place Mouse Pad,DP3,Easy,4,100
+Place Mouse Pad,DP3,Hard,1,100
+Place Object Basket,RDT,Easy,33,100
+Place Object Basket,RDT,Hard,17,100
+Place Object Basket,Pi0,Easy,16,100
+Place Object Basket,Pi0,Hard,2,100
+Place Object Basket,ACT,Easy,15,100
+Place Object Basket,ACT,Hard,0,100
+Place Object Basket,DP,Easy,15,100
+Place Object Basket,DP,Hard,0,100
+Place Object Basket,DP3,Easy,65,100
+Place Object Basket,DP3,Hard,0,100
+Place Object Scale,RDT,Easy,1,100
+Place Object Scale,RDT,Hard,0,100
+Place Object Scale,Pi0,Easy,10,100
+Place Object Scale,Pi0,Hard,0,100
+Place Object Scale,ACT,Easy,0,100
+Place Object Scale,ACT,Hard,0,100
+Place Object Scale,DP,Easy,1,100
+Place Object Scale,DP,Hard,0,100
+Place Object Scale,DP3,Easy,15,100
+Place Object Scale,DP3,Hard,0,100
+Place Object Stand,RDT,Easy,15,100
+Place Object Stand,RDT,Hard,5,100
+Place Object Stand,Pi0,Easy,36,100
+Place Object Stand,Pi0,Hard,11,100
+Place Object Stand,ACT,Easy,1,100
+Place Object Stand,ACT,Hard,0,100
+Place Object Stand,DP,Easy,22,100
+Place Object Stand,DP,Hard,0,100
+Place Object Stand,DP3,Easy,60,100
+Place Object Stand,DP3,Hard,0,100
+Place Phone Stand,RDT,Easy,15,100
+Place Phone Stand,RDT,Hard,6,100
+Place Phone Stand,Pi0,Easy,35,100
+Place Phone Stand,Pi0,Hard,7,100
+Place Phone Stand,ACT,Easy,2,100
+Place Phone Stand,ACT,Hard,0,100
+Place Phone Stand,DP,Easy,13,100
+Place Phone Stand,DP,Hard,0,100
+Place Phone Stand,DP3,Easy,44,100
+Place Phone Stand,DP3,Hard,2,100
+Place Shoe,RDT,Easy,35,100
+Place Shoe,RDT,Hard,7,100
+Place Shoe,Pi0,Easy,28,100
+Place Shoe,Pi0,Hard,6,100
+Place Shoe,ACT,Easy,5,100
+Place Shoe,ACT,Hard,0,100
+Place Shoe,DP,Easy,23,100
+Place Shoe,DP,Hard,0,100
+Place Shoe,DP3,Easy,58,100
+Place Shoe,DP3,Hard,2,100
+Press Stapler,RDT,Easy,41,100
+Press Stapler,RDT,Hard,24,100
+Press Stapler,Pi0,Easy,62,100
+Press Stapler,Pi0,Hard,29,100
+Press Stapler,ACT,Easy,31,100
+Press Stapler,ACT,Hard,6,100
+Press Stapler,DP,Easy,6,100
+Press Stapler,DP,Hard,0,100
+Press Stapler,DP3,Easy,69,100
+Press Stapler,DP3,Hard,3,100
+Put Bottles Dustbin,RDT,Easy,21,100
+Put Bottles Dustbin,RDT,Hard,4,100
+Put Bottles Dustbin,Pi0,Easy,54,100
+Put Bottles Dustbin,Pi0,Hard,13,100
+Put Bottles Dustbin,ACT,Easy,27,100
+Put Bottles Dustbin,ACT,Hard,1,100
+Put Bottles Dustbin,DP,Easy,22,100
+Put Bottles Dustbin,DP,Hard,0,100
+Put Bottles Dustbin,DP3,Easy,60,100
+Put Bottles Dustbin,DP3,Hard,21,100
+Put Object Cabinet,RDT,Easy,33,100
+Put Object Cabinet,RDT,Hard,18,100
+Put Object Cabinet,Pi0,Easy,68,100
+Put Object Cabinet,Pi0,Hard,18,100
+Put Object Cabinet,ACT,Easy,15,100
+Put Object Cabinet,ACT,Hard,0,100
+Put Object Cabinet,DP,Easy,42,100
+Put Object Cabinet,DP,Hard,0,100
+Put Object Cabinet,DP3,Easy,72,100
+Put Object Cabinet,DP3,Hard,1,100
+Rotate QRcode,RDT,Easy,50,100
+Rotate QRcode,RDT,Hard,5,100
+Rotate QRcode,Pi0,Easy,68,100
+Rotate QRcode,Pi0,Hard,15,100
+Rotate QRcode,ACT,Easy,1,100
+Rotate QRcode,ACT,Hard,0,100
+Rotate QRcode,DP,Easy,13,100
+Rotate QRcode,DP,Hard,0,100
+Rotate QRcode,DP3,Easy,74,100
+Rotate QRcode,DP3,Hard,1,100
+Scan Object,RDT,Easy,4,100
+Scan Object,RDT,Hard,1,100
+Scan Object,Pi0,Easy,18,100
+Scan Object,Pi0,Hard,1,100
+Scan Object,ACT,Easy,2,100
+Scan Object,ACT,Hard,0,100
+Scan Object,DP,Easy,9,100
+Scan Object,DP,Hard,0,100
+Scan Object,DP3,Easy,31,100
+Scan Object,DP3,Hard,1,100
+Shake Bottle Horizontally,RDT,Easy,84,100
+Shake Bottle Horizontally,RDT,Hard,51,100
+Shake Bottle Horizontally,Pi0,Easy,99,100
+Shake Bottle Horizontally,Pi0,Hard,51,100
+Shake Bottle Horizontally,ACT,Easy,63,100
+Shake Bottle Horizontally,ACT,Hard,4,100
+Shake Bottle Horizontally,DP,Easy,59,100
+Shake Bottle Horizontally,DP,Hard,18,100
+Shake Bottle Horizontally,DP3,Easy,100,100
+Shake Bottle Horizontally,DP3,Hard,25,100
+Shake Bottle,RDT,Easy,74,100
+Shake Bottle,RDT,Hard,45,100
+Shake Bottle,Pi0,Easy,97,100
+Shake Bottle,Pi0,Hard,60,100
+Shake Bottle,ACT,Easy,74,100
+Shake Bottle,ACT,Hard,10,100
+Shake Bottle,DP,Easy,65,100
+Shake Bottle,DP,Hard,8,100
+Shake Bottle,DP3,Easy,98,100
+Shake Bottle,DP3,Hard,19,100
+Stack Blocks Three,RDT,Easy,2,100
+Stack Blocks Three,RDT,Hard,0,100
+Stack Blocks Three,Pi0,Easy,17,100
+Stack Blocks Three,Pi0,Hard,0,100
+Stack Blocks Three,ACT,Easy,0,100
+Stack Blocks Three,ACT,Hard,0,100
+Stack Blocks Three,DP,Easy,0,100
+Stack Blocks Three,DP,Hard,0,100
+Stack Blocks Three,DP3,Easy,1,100
+Stack Blocks Three,DP3,Hard,0,100
+Stack Blocks Two,RDT,Easy,21,100
+Stack Blocks Two,RDT,Hard,2,100
+Stack Blocks Two,Pi0,Easy,42,100
+Stack Blocks Two,Pi0,Hard,1,100
+Stack Blocks Two,ACT,Easy,25,100
+Stack Blocks Two,ACT,Hard,0,100
+Stack Blocks Two,DP,Easy,7,100
+Stack Blocks Two,DP,Hard,0,100
+Stack Blocks Two,DP3,Easy,24,100
+Stack Blocks Two,DP3,Hard,0,100
+Stack Bowls Three,RDT,Easy,51,100
+Stack Bowls Three,RDT,Hard,17,100
+Stack Bowls Three,Pi0,Easy,66,100
+Stack Bowls Three,Pi0,Hard,24,100
+Stack Bowls Three,ACT,Easy,48,100
+Stack Bowls Three,ACT,Hard,0,100
+Stack Bowls Three,DP,Easy,63,100
+Stack Bowls Three,DP,Hard,0,100
+Stack Bowls Three,DP3,Easy,57,100
+Stack Bowls Three,DP3,Hard,5,100
+Stack Bowls Two,RDT,Easy,76,100
+Stack Bowls Two,RDT,Hard,30,100
+Stack Bowls Two,Pi0,Easy,91,100
+Stack Bowls Two,Pi0,Hard,41,100
+Stack Bowls Two,ACT,Easy,82,100
+Stack Bowls Two,ACT,Hard,0,100
+Stack Bowls Two,DP,Easy,61,100
+Stack Bowls Two,DP,Hard,0,100
+Stack Bowls Two,DP3,Easy,83,100
+Stack Bowls Two,DP3,Hard,6,100
+Stamp Seal,RDT,Easy,1,100
+Stamp Seal,RDT,Hard,0,100
+Stamp Seal,Pi0,Easy,3,100
+Stamp Seal,Pi0,Hard,4,100
+Stamp Seal,ACT,Easy,2,100
+Stamp Seal,ACT,Hard,0,100
+Stamp Seal,DP,Easy,2,100
+Stamp Seal,DP,Hard,0,100
+Stamp Seal,DP3,Easy,18,100
+Stamp Seal,DP3,Hard,0,100
+Turn Switch,RDT,Easy,35,100
+Turn Switch,RDT,Hard,15,100
+Turn Switch,Pi0,Easy,27,100
+Turn Switch,Pi0,Hard,23,100
+Turn Switch,ACT,Easy,5,100
+Turn Switch,ACT,Hard,2,100
+Turn Switch,DP,Easy,36,100
+Turn Switch,DP,Hard,1,100
+Turn Switch,DP3,Easy,46,100
+Turn Switch,DP3,Hard,8,100

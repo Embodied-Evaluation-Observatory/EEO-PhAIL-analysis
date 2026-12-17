@@ -1,0 +1,501 @@
+task,embodiment,pipeline,success_pct,n
+Adjust Bottle,Aloha,RT1.0,92,100
+Adjust Bottle,Aloha,RT2.0,88,100
+Adjust Bottle,ARX,RT1.0,39,100
+Adjust Bottle,ARX,RT2.0,0,100
+Adjust Bottle,Franka,RT1.0,7,100
+Adjust Bottle,Franka,RT2.0,93,100
+Adjust Bottle,Piper,RT1.0,94,100
+Adjust Bottle,Piper,RT2.0,34,100
+Adjust Bottle,UR5,RT1.0,0,100
+Adjust Bottle,UR5,RT2.0,12,100
+Beat Block Hammer,Aloha,RT1.0,68,100
+Beat Block Hammer,Aloha,RT2.0,86,100
+Beat Block Hammer,ARX,RT1.0,95,100
+Beat Block Hammer,ARX,RT2.0,0,100
+Beat Block Hammer,Franka,RT1.0,86,100
+Beat Block Hammer,Franka,RT2.0,64,100
+Beat Block Hammer,Piper,RT1.0,93,100
+Beat Block Hammer,Piper,RT2.0,98,100
+Beat Block Hammer,UR5,RT1.0,15,100
+Beat Block Hammer,UR5,RT2.0,90,100
+Blocks Ranking Rgb,Aloha,RT1.0,92,100
+Blocks Ranking Rgb,Aloha,RT2.0,98,100
+Blocks Ranking Rgb,ARX,RT1.0,96,100
+Blocks Ranking Rgb,ARX,RT2.0,0,100
+Blocks Ranking Rgb,Franka,RT1.0,82,100
+Blocks Ranking Rgb,Franka,RT2.0,96,100
+Blocks Ranking Rgb,Piper,RT1.0,97,100
+Blocks Ranking Rgb,Piper,RT2.0,99,100
+Blocks Ranking Rgb,UR5,RT1.0,13,100
+Blocks Ranking Rgb,UR5,RT2.0,53,100
+Blocks Ranking Size,Aloha,RT1.0,90,100
+Blocks Ranking Size,Aloha,RT2.0,95,100
+Blocks Ranking Size,ARX,RT1.0,92,100
+Blocks Ranking Size,ARX,RT2.0,0,100
+Blocks Ranking Size,Franka,RT1.0,60,100
+Blocks Ranking Size,Franka,RT2.0,96,100
+Blocks Ranking Size,Piper,RT1.0,97,100
+Blocks Ranking Size,Piper,RT2.0,89,100
+Blocks Ranking Size,UR5,RT1.0,7,100
+Blocks Ranking Size,UR5,RT2.0,38,100
+Click Alarmclock,Aloha,RT1.0,89,100
+Click Alarmclock,Aloha,RT2.0,99,100
+Click Alarmclock,ARX,RT1.0,100,100
+Click Alarmclock,ARX,RT2.0,0,100
+Click Alarmclock,Franka,RT1.0,95,100
+Click Alarmclock,Franka,RT2.0,92,100
+Click Alarmclock,Piper,RT1.0,99,100
+Click Alarmclock,Piper,RT2.0,100,100
+Click Alarmclock,UR5,RT1.0,0,100
+Click Alarmclock,UR5,RT2.0,95,100
+Click Bell,Aloha,RT1.0,100,100
+Click Bell,Aloha,RT2.0,100,100
+Click Bell,ARX,RT1.0,100,100
+Click Bell,ARX,RT2.0,9,100
+Click Bell,Franka,RT1.0,100,100
+Click Bell,Franka,RT2.0,100,100
+Click Bell,Piper,RT1.0,100,100
+Click Bell,Piper,RT2.0,100,100
+Click Bell,UR5,RT1.0,91,100
+Click Bell,UR5,RT2.0,100,100
+Dump Bin Bigbin,Aloha,RT1.0,85,100
+Dump Bin Bigbin,Aloha,RT2.0,98,100
+Dump Bin Bigbin,ARX,RT1.0,90,100
+Dump Bin Bigbin,ARX,RT2.0,0,100
+Dump Bin Bigbin,Franka,RT1.0,82,100
+Dump Bin Bigbin,Franka,RT2.0,84,100
+Dump Bin Bigbin,Piper,RT1.0,100,100
+Dump Bin Bigbin,Piper,RT2.0,84,100
+Dump Bin Bigbin,UR5,RT1.0,9,100
+Dump Bin Bigbin,UR5,RT2.0,80,100
+Grab Roller,Aloha,RT1.0,95,100
+Grab Roller,Aloha,RT2.0,69,100
+Grab Roller,ARX,RT1.0,99,100
+Grab Roller,ARX,RT2.0,0,100
+Grab Roller,Franka,RT1.0,80,100
+Grab Roller,Franka,RT2.0,95,100
+Grab Roller,Piper,RT1.0,69,100
+Grab Roller,Piper,RT2.0,99,100
+Grab Roller,UR5,RT1.0,7,100
+Grab Roller,UR5,RT2.0,81,100
+Handover Block,Aloha,RT1.0,1,100
+Handover Block,Aloha,RT2.0,3,100
+Handover Block,ARX,RT1.0,0,100
+Handover Block,ARX,RT2.0,0,100
+Handover Block,Franka,RT1.0,4,100
+Handover Block,Franka,RT2.0,83,100
+Handover Block,Piper,RT1.0,81,100
+Handover Block,Piper,RT2.0,0,100
+Handover Block,UR5,RT1.0,44,100
+Handover Block,UR5,RT2.0,0,100
+Handover Mic,Aloha,RT1.0,62,100
+Handover Mic,Aloha,RT2.0,80,100
+Handover Mic,ARX,RT1.0,92,100
+Handover Mic,ARX,RT2.0,28,100
+Handover Mic,Franka,RT1.0,0,100
+Handover Mic,Franka,RT2.0,87,100
+Handover Mic,Piper,RT1.0,98,100
+Handover Mic,Piper,RT2.0,84,100
+Handover Mic,UR5,RT1.0,65,100
+Handover Mic,UR5,RT2.0,14,100
+Hanging Mug,Aloha,RT1.0,68,100
+Hanging Mug,Aloha,RT2.0,76,100
+Hanging Mug,ARX,RT1.0,5,100
+Hanging Mug,ARX,RT2.0,0,100
+Hanging Mug,Franka,RT1.0,12,100
+Hanging Mug,Franka,RT2.0,63,100
+Hanging Mug,Piper,RT1.0,73,100
+Hanging Mug,Piper,RT2.0,11,100
+Hanging Mug,UR5,RT1.0,0,100
+Hanging Mug,UR5,RT2.0,11,100
+Lift Pot,Aloha,RT1.0,27,100
+Lift Pot,Aloha,RT2.0,50,100
+Lift Pot,ARX,RT1.0,24,100
+Lift Pot,ARX,RT2.0,5,100
+Lift Pot,Franka,RT1.0,40,100
+Lift Pot,Franka,RT2.0,27,100
+Lift Pot,Piper,RT1.0,50,100
+Lift Pot,Piper,RT2.0,36,100
+Lift Pot,UR5,RT1.0,31,100
+Lift Pot,UR5,RT2.0,40,100
+Move Can Pot,Aloha,RT1.0,18,100
+Move Can Pot,Aloha,RT2.0,0,100
+Move Can Pot,ARX,RT1.0,37,100
+Move Can Pot,ARX,RT2.0,2,100
+Move Can Pot,Franka,RT1.0,4,100
+Move Can Pot,Franka,RT2.0,93,100
+Move Can Pot,Piper,RT1.0,65,100
+Move Can Pot,Piper,RT2.0,92,100
+Move Can Pot,UR5,RT1.0,96,100
+Move Can Pot,UR5,RT2.0,99,100
+Move Pillbottle Pad,Aloha,RT1.0,30,100
+Move Pillbottle Pad,Aloha,RT2.0,52,100
+Move Pillbottle Pad,ARX,RT1.0,15,100
+Move Pillbottle Pad,ARX,RT2.0,0,100
+Move Pillbottle Pad,Franka,RT1.0,35,100
+Move Pillbottle Pad,Franka,RT2.0,67,100
+Move Pillbottle Pad,Piper,RT1.0,90,100
+Move Pillbottle Pad,Piper,RT2.0,69,100
+Move Pillbottle Pad,UR5,RT1.0,47,100
+Move Pillbottle Pad,UR5,RT2.0,86,100
+Move Playingcard Away,Aloha,RT1.0,93,100
+Move Playingcard Away,Aloha,RT2.0,100,100
+Move Playingcard Away,ARX,RT1.0,100,100
+Move Playingcard Away,ARX,RT2.0,0,100
+Move Playingcard Away,Franka,RT1.0,87,100
+Move Playingcard Away,Franka,RT2.0,99,100
+Move Playingcard Away,Piper,RT1.0,100,100
+Move Playingcard Away,Piper,RT2.0,100,100
+Move Playingcard Away,UR5,RT1.0,63,100
+Move Playingcard Away,UR5,RT2.0,66,100
+Move Stapler Pad,Aloha,RT1.0,94,100
+Move Stapler Pad,Aloha,RT2.0,92,100
+Move Stapler Pad,ARX,RT1.0,88,100
+Move Stapler Pad,ARX,RT2.0,0,100
+Move Stapler Pad,Franka,RT1.0,95,100
+Move Stapler Pad,Franka,RT2.0,92,100
+Move Stapler Pad,Piper,RT1.0,96,100
+Move Stapler Pad,Piper,RT2.0,89,100
+Move Stapler Pad,UR5,RT1.0,13,100
+Move Stapler Pad,UR5,RT2.0,75,100
+Open Laptop,Aloha,RT1.0,76,100
+Open Laptop,Aloha,RT2.0,91,100
+Open Laptop,ARX,RT1.0,78,100
+Open Laptop,ARX,RT2.0,14,100
+Open Laptop,Franka,RT1.0,55,100
+Open Laptop,Franka,RT2.0,82,100
+Open Laptop,Piper,RT1.0,92,100
+Open Laptop,Piper,RT2.0,77,100
+Open Laptop,UR5,RT1.0,23,100
+Open Laptop,UR5,RT2.0,51,100
+Open Microwave,Aloha,RT1.0,65,100
+Open Microwave,Aloha,RT2.0,85,100
+Open Microwave,ARX,RT1.0,75,100
+Open Microwave,ARX,RT2.0,5,100
+Open Microwave,Franka,RT1.0,33,100
+Open Microwave,Franka,RT2.0,96,100
+Open Microwave,Piper,RT1.0,80,100
+Open Microwave,Piper,RT2.0,59,100
+Open Microwave,UR5,RT1.0,2,100
+Open Microwave,UR5,RT2.0,23,100
+Pick Diverse Bottles,Aloha,RT1.0,11,100
+Pick Diverse Bottles,Aloha,RT2.0,1,100
+Pick Diverse Bottles,ARX,RT1.0,0,100
+Pick Diverse Bottles,ARX,RT2.0,0,100
+Pick Diverse Bottles,Franka,RT1.0,0,100
+Pick Diverse Bottles,Franka,RT2.0,51,100
+Pick Diverse Bottles,Piper,RT1.0,2,100
+Pick Diverse Bottles,Piper,RT2.0,0,100
+Pick Diverse Bottles,UR5,RT1.0,27,100
+Pick Diverse Bottles,UR5,RT2.0,4,100
+Pick Dual Bottles,Aloha,RT1.0,8,100
+Pick Dual Bottles,Aloha,RT2.0,3,100
+Pick Dual Bottles,ARX,RT1.0,0,100
+Pick Dual Bottles,ARX,RT2.0,0,100
+Pick Dual Bottles,Franka,RT1.0,0,100
+Pick Dual Bottles,Franka,RT2.0,92,100
+Pick Dual Bottles,Piper,RT1.0,6,100
+Pick Dual Bottles,Piper,RT2.0,0,100
+Pick Dual Bottles,UR5,RT1.0,81,100
+Pick Dual Bottles,UR5,RT2.0,7,100
+Place A2B Left,Aloha,RT1.0,65,100
+Place A2B Left,Aloha,RT2.0,75,100
+Place A2B Left,ARX,RT1.0,70,100
+Place A2B Left,ARX,RT2.0,0,100
+Place A2B Left,Franka,RT1.0,72,100
+Place A2B Left,Franka,RT2.0,80,100
+Place A2B Left,Piper,RT1.0,88,100
+Place A2B Left,Piper,RT2.0,64,100
+Place A2B Left,UR5,RT1.0,29,100
+Place A2B Left,UR5,RT2.0,76,100
+Place A2B Right,Aloha,RT1.0,70,100
+Place A2B Right,Aloha,RT2.0,68,100
+Place A2B Right,ARX,RT1.0,68,100
+Place A2B Right,ARX,RT2.0,0,100
+Place A2B Right,Franka,RT1.0,69,100
+Place A2B Right,Franka,RT2.0,81,100
+Place A2B Right,Piper,RT1.0,82,100
+Place A2B Right,Piper,RT2.0,64,100
+Place A2B Right,UR5,RT1.0,31,100
+Place A2B Right,UR5,RT2.0,66,100
+Place Bread Basket,Aloha,RT1.0,91,100
+Place Bread Basket,Aloha,RT2.0,91,100
+Place Bread Basket,ARX,RT1.0,69,100
+Place Bread Basket,ARX,RT2.0,0,100
+Place Bread Basket,Franka,RT1.0,78,100
+Place Bread Basket,Franka,RT2.0,89,100
+Place Bread Basket,Piper,RT1.0,88,100
+Place Bread Basket,Piper,RT2.0,62,100
+Place Bread Basket,UR5,RT1.0,1,100
+Place Bread Basket,UR5,RT2.0,67,100
+Place Bread Skillet,Aloha,RT1.0,31,100
+Place Bread Skillet,Aloha,RT2.0,28,100
+Place Bread Skillet,ARX,RT1.0,42,100
+Place Bread Skillet,ARX,RT2.0,0,100
+Place Bread Skillet,Franka,RT1.0,42,100
+Place Bread Skillet,Franka,RT2.0,34,100
+Place Bread Skillet,Piper,RT1.0,26,100
+Place Bread Skillet,Piper,RT2.0,42,100
+Place Bread Skillet,UR5,RT1.0,0,100
+Place Bread Skillet,UR5,RT2.0,37,100
+Place Can Basket,Aloha,RT1.0,47,100
+Place Can Basket,Aloha,RT2.0,1,100
+Place Can Basket,ARX,RT1.0,38,100
+Place Can Basket,ARX,RT2.0,0,100
+Place Can Basket,Franka,RT1.0,11,100
+Place Can Basket,Franka,RT2.0,70,100
+Place Can Basket,Piper,RT1.0,28,100
+Place Can Basket,Piper,RT2.0,61,100
+Place Can Basket,UR5,RT1.0,0,100
+Place Can Basket,UR5,RT2.0,3,100
+Place Cans Plasticbox,Aloha,RT1.0,96,100
+Place Cans Plasticbox,Aloha,RT2.0,93,100
+Place Cans Plasticbox,ARX,RT1.0,98,100
+Place Cans Plasticbox,ARX,RT2.0,0,100
+Place Cans Plasticbox,Franka,RT1.0,11,100
+Place Cans Plasticbox,Franka,RT2.0,100,100
+Place Cans Plasticbox,Piper,RT1.0,96,100
+Place Cans Plasticbox,Piper,RT2.0,85,100
+Place Cans Plasticbox,UR5,RT1.0,0,100
+Place Cans Plasticbox,UR5,RT2.0,82,100
+Place Container Plate,Aloha,RT1.0,86,100
+Place Container Plate,Aloha,RT2.0,85,100
+Place Container Plate,ARX,RT1.0,83,100
+Place Container Plate,ARX,RT2.0,0,100
+Place Container Plate,Franka,RT1.0,82,100
+Place Container Plate,Franka,RT2.0,89,100
+Place Container Plate,Piper,RT1.0,86,100
+Place Container Plate,Piper,RT2.0,86,100
+Place Container Plate,UR5,RT1.0,37,100
+Place Container Plate,UR5,RT2.0,81,100
+Place Dual Shoes,Aloha,RT1.0,73,100
+Place Dual Shoes,Aloha,RT2.0,28,100
+Place Dual Shoes,ARX,RT1.0,36,100
+Place Dual Shoes,ARX,RT2.0,0,100
+Place Dual Shoes,Franka,RT1.0,40,100
+Place Dual Shoes,Franka,RT2.0,77,100
+Place Dual Shoes,Piper,RT1.0,31,100
+Place Dual Shoes,Piper,RT2.0,41,100
+Place Dual Shoes,UR5,RT1.0,1,100
+Place Dual Shoes,UR5,RT2.0,32,100
+Place Empty Cup,Aloha,RT1.0,92,100
+Place Empty Cup,Aloha,RT2.0,100,100
+Place Empty Cup,ARX,RT1.0,100,100
+Place Empty Cup,ARX,RT2.0,0,100
+Place Empty Cup,Franka,RT1.0,100,100
+Place Empty Cup,Franka,RT2.0,92,100
+Place Empty Cup,Piper,RT1.0,100,100
+Place Empty Cup,Piper,RT2.0,100,100
+Place Empty Cup,UR5,RT1.0,4,100
+Place Empty Cup,UR5,RT2.0,100,100
+Place Fan,Aloha,RT1.0,93,100
+Place Fan,Aloha,RT2.0,96,100
+Place Fan,ARX,RT1.0,75,100
+Place Fan,ARX,RT2.0,0,100
+Place Fan,Franka,RT1.0,85,100
+Place Fan,Franka,RT2.0,95,100
+Place Fan,Piper,RT1.0,93,100
+Place Fan,Piper,RT2.0,83,100
+Place Fan,UR5,RT1.0,0,100
+Place Fan,UR5,RT2.0,65,100
+Place Burger Fries,Aloha,RT1.0,96,100
+Place Burger Fries,Aloha,RT2.0,95,100
+Place Burger Fries,ARX,RT1.0,85,100
+Place Burger Fries,ARX,RT2.0,0,100
+Place Burger Fries,Franka,RT1.0,78,100
+Place Burger Fries,Franka,RT2.0,97,100
+Place Burger Fries,Piper,RT1.0,98,100
+Place Burger Fries,Piper,RT2.0,80,100
+Place Burger Fries,UR5,RT1.0,36,100
+Place Burger Fries,UR5,RT2.0,74,100
+Place Mouse Pad,Aloha,RT1.0,100,100
+Place Mouse Pad,Aloha,RT2.0,80,100
+Place Mouse Pad,ARX,RT1.0,99,100
+Place Mouse Pad,ARX,RT2.0,2,100
+Place Mouse Pad,Franka,RT1.0,96,100
+Place Mouse Pad,Franka,RT2.0,99,100
+Place Mouse Pad,Piper,RT1.0,89,100
+Place Mouse Pad,Piper,RT2.0,100,100
+Place Mouse Pad,UR5,RT1.0,23,100
+Place Mouse Pad,UR5,RT2.0,73,100
+Place Object Basket,Aloha,RT1.0,68,100
+Place Object Basket,Aloha,RT2.0,13,100
+Place Object Basket,ARX,RT1.0,68,100
+Place Object Basket,ARX,RT2.0,0,100
+Place Object Basket,Franka,RT1.0,30,100
+Place Object Basket,Franka,RT2.0,74,100
+Place Object Basket,Piper,RT1.0,14,100
+Place Object Basket,Piper,RT2.0,61,100
+Place Object Basket,UR5,RT1.0,0,100
+Place Object Basket,UR5,RT2.0,7,100
+Place Object Scale,Aloha,RT1.0,77,100
+Place Object Scale,Aloha,RT2.0,93,100
+Place Object Scale,ARX,RT1.0,94,100
+Place Object Scale,ARX,RT2.0,0,100
+Place Object Scale,Franka,RT1.0,87,100
+Place Object Scale,Franka,RT2.0,78,100
+Place Object Scale,Piper,RT1.0,92,100
+Place Object Scale,Piper,RT2.0,82,100
+Place Object Scale,UR5,RT1.0,2,100
+Place Object Scale,UR5,RT2.0,76,100
+Place Object Stand,Aloha,RT1.0,90,100
+Place Object Stand,Aloha,RT2.0,92,100
+Place Object Stand,ARX,RT1.0,81,100
+Place Object Stand,ARX,RT2.0,0,100
+Place Object Stand,Franka,RT1.0,90,100
+Place Object Stand,Franka,RT2.0,97,100
+Place Object Stand,Piper,RT1.0,99,100
+Place Object Stand,Piper,RT2.0,81,100
+Place Object Stand,UR5,RT1.0,9,100
+Place Object Stand,UR5,RT2.0,92,100
+Place Phone Stand,Aloha,RT1.0,66,100
+Place Phone Stand,Aloha,RT2.0,78,100
+Place Phone Stand,ARX,RT1.0,52,100
+Place Phone Stand,ARX,RT2.0,22,100
+Place Phone Stand,Franka,RT1.0,44,100
+Place Phone Stand,Franka,RT2.0,66,100
+Place Phone Stand,Piper,RT1.0,78,100
+Place Phone Stand,Piper,RT2.0,45,100
+Place Phone Stand,UR5,RT1.0,53,100
+Place Phone Stand,UR5,RT2.0,49,100
+Place Shoe,Aloha,RT1.0,87,100
+Place Shoe,Aloha,RT2.0,85,100
+Place Shoe,ARX,RT1.0,70,100
+Place Shoe,ARX,RT2.0,0,100
+Place Shoe,Franka,RT1.0,97,100
+Place Shoe,Franka,RT2.0,84,100
+Place Shoe,Piper,RT1.0,85,100
+Place Shoe,Piper,RT2.0,74,100
+Place Shoe,UR5,RT1.0,7,100
+Place Shoe,UR5,RT2.0,91,100
+Press Stapler,Aloha,RT1.0,87,100
+Press Stapler,Aloha,RT2.0,96,100
+Press Stapler,ARX,RT1.0,99,100
+Press Stapler,ARX,RT2.0,0,100
+Press Stapler,Franka,RT1.0,77,100
+Press Stapler,Franka,RT2.0,98,100
+Press Stapler,Piper,RT1.0,96,100
+Press Stapler,Piper,RT2.0,100,100
+Press Stapler,UR5,RT1.0,59,100
+Press Stapler,UR5,RT2.0,72,100
+Put Bottles Dustbin,Aloha,RT1.0,0,100
+Put Bottles Dustbin,Aloha,RT2.0,0,100
+Put Bottles Dustbin,ARX,RT1.0,0,100
+Put Bottles Dustbin,ARX,RT2.0,0,100
+Put Bottles Dustbin,Franka,RT1.0,0,100
+Put Bottles Dustbin,Franka,RT2.0,71,100
+Put Bottles Dustbin,Piper,RT1.0,1,100
+Put Bottles Dustbin,Piper,RT2.0,0,100
+Put Bottles Dustbin,UR5,RT1.0,56,100
+Put Bottles Dustbin,UR5,RT2.0,0,100
+Put Object Cabinet,Aloha,RT1.0,13,100
+Put Object Cabinet,Aloha,RT2.0,56,100
+Put Object Cabinet,ARX,RT1.0,43,100
+Put Object Cabinet,ARX,RT2.0,0,100
+Put Object Cabinet,Franka,RT1.0,0,100
+Put Object Cabinet,Franka,RT2.0,14,100
+Put Object Cabinet,Piper,RT1.0,24,100
+Put Object Cabinet,Piper,RT2.0,55,100
+Put Object Cabinet,UR5,RT1.0,0,100
+Put Object Cabinet,UR5,RT2.0,0,100
+Rotate Qrcode,Aloha,RT1.0,78,100
+Rotate Qrcode,Aloha,RT2.0,83,100
+Rotate Qrcode,ARX,RT1.0,98,100
+Rotate Qrcode,ARX,RT2.0,0,100
+Rotate Qrcode,Franka,RT1.0,81,100
+Rotate Qrcode,Franka,RT2.0,75,100
+Rotate Qrcode,Piper,RT1.0,74,100
+Rotate Qrcode,Piper,RT2.0,94,100
+Rotate Qrcode,UR5,RT1.0,0,100
+Rotate Qrcode,UR5,RT2.0,67,100
+Scan Object,Aloha,RT1.0,8,100
+Scan Object,Aloha,RT2.0,13,100
+Scan Object,ARX,RT1.0,21,100
+Scan Object,ARX,RT2.0,0,100
+Scan Object,Franka,RT1.0,8,100
+Scan Object,Franka,RT2.0,4,100
+Scan Object,Piper,RT1.0,45,100
+Scan Object,Piper,RT2.0,26,100
+Scan Object,UR5,RT1.0,0,100
+Scan Object,UR5,RT2.0,19,100
+Shake Bottle,Aloha,RT1.0,62,100
+Shake Bottle,Aloha,RT2.0,95,100
+Shake Bottle,ARX,RT1.0,82,100
+Shake Bottle,ARX,RT2.0,1,100
+Shake Bottle,Franka,RT1.0,98,100
+Shake Bottle,Franka,RT2.0,89,100
+Shake Bottle,Piper,RT1.0,94,100
+Shake Bottle,Piper,RT2.0,85,100
+Shake Bottle,UR5,RT1.0,74,100
+Shake Bottle,UR5,RT2.0,97,100
+Shake Bottle Horizontally,Aloha,RT1.0,64,100
+Shake Bottle Horizontally,Aloha,RT2.0,93,100
+Shake Bottle Horizontally,ARX,RT1.0,81,100
+Shake Bottle Horizontally,ARX,RT2.0,1,100
+Shake Bottle Horizontally,Franka,RT1.0,97,100
+Shake Bottle Horizontally,Franka,RT2.0,90,100
+Shake Bottle Horizontally,Piper,RT1.0,94,100
+Shake Bottle Horizontally,Piper,RT2.0,85,100
+Shake Bottle Horizontally,UR5,RT1.0,74,100
+Shake Bottle Horizontally,UR5,RT2.0,98,100
+Stack Blocks Three,Aloha,RT1.0,98,100
+Stack Blocks Three,Aloha,RT2.0,97,100
+Stack Blocks Three,ARX,RT1.0,95,100
+Stack Blocks Three,ARX,RT2.0,0,100
+Stack Blocks Three,Franka,RT1.0,83,100
+Stack Blocks Three,Franka,RT2.0,94,100
+Stack Blocks Three,Piper,RT1.0,96,100
+Stack Blocks Three,Piper,RT2.0,80,100
+Stack Blocks Three,UR5,RT1.0,0,100
+Stack Blocks Three,UR5,RT2.0,51,100
+Stack Blocks Two,Aloha,RT1.0,99,100
+Stack Blocks Two,Aloha,RT2.0,99,100
+Stack Blocks Two,ARX,RT1.0,100,100
+Stack Blocks Two,ARX,RT2.0,0,100
+Stack Blocks Two,Franka,RT1.0,94,100
+Stack Blocks Two,Franka,RT2.0,98,100
+Stack Blocks Two,Piper,RT1.0,99,100
+Stack Blocks Two,Piper,RT2.0,96,100
+Stack Blocks Two,UR5,RT1.0,2,100
+Stack Blocks Two,UR5,RT2.0,68,100
+Stack Bowls Three,Aloha,RT1.0,27,100
+Stack Bowls Three,Aloha,RT2.0,64,100
+Stack Bowls Three,ARX,RT1.0,76,100
+Stack Bowls Three,ARX,RT2.0,0,100
+Stack Bowls Three,Franka,RT1.0,76,100
+Stack Bowls Three,Franka,RT2.0,43,100
+Stack Bowls Three,Piper,RT1.0,58,100
+Stack Bowls Three,Piper,RT2.0,82,100
+Stack Bowls Three,UR5,RT1.0,0,100
+Stack Bowls Three,UR5,RT2.0,81,100
+Stack Bowls Two,Aloha,RT1.0,63,100
+Stack Bowls Two,Aloha,RT2.0,84,100
+Stack Bowls Two,ARX,RT1.0,88,100
+Stack Bowls Two,ARX,RT2.0,0,100
+Stack Bowls Two,Franka,RT1.0,94,100
+Stack Bowls Two,Franka,RT2.0,78,100
+Stack Bowls Two,Piper,RT1.0,82,100
+Stack Bowls Two,Piper,RT2.0,88,100
+Stack Bowls Two,UR5,RT1.0,4,100
+Stack Bowls Two,UR5,RT2.0,94,100
+Stamp Seal,Aloha,RT1.0,46,100
+Stamp Seal,Aloha,RT2.0,91,100
+Stamp Seal,ARX,RT1.0,95,100
+Stamp Seal,ARX,RT2.0,0,100
+Stamp Seal,Franka,RT1.0,100,100
+Stamp Seal,Franka,RT2.0,56,100
+Stamp Seal,Piper,RT1.0,91,100
+Stamp Seal,Piper,RT2.0,4,100
+Stamp Seal,UR5,RT1.0,37,100
+Stamp Seal,UR5,RT2.0,100,100
+Turn Switch,Aloha,RT1.0,27,100
+Turn Switch,Aloha,RT2.0,3,100
+Turn Switch,ARX,RT1.0,51,100
+Turn Switch,ARX,RT2.0,28,100
+Turn Switch,Franka,RT1.0,10,100
+Turn Switch,Franka,RT2.0,74,100
+Turn Switch,Piper,RT1.0,3,100
+Turn Switch,Piper,RT2.0,36,100
+Turn Switch,UR5,RT1.0,81,100
+Turn Switch,UR5,RT2.0,10,100

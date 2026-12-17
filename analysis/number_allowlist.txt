@@ -1,0 +1,13 @@
+# Numbers the manuscript is allowed to state without a results/*.csv behind them.
+#
+# Every entry needs a reason that names where the number comes from and why it cannot
+# live in a CSV: a published value from another paper, a protocol constant, or a
+# quantity the field fixes by convention. "It is in the text" is not a reason.
+#
+# Format, one per line:   <value>  # <reason>
+# Two or more decimals only; integers are not checked (years, section numbers, thresholds
+# like 30/60/120 s, J = 8, and alpha = 0.05 are protocol or convention, not measurements).
+#
+# Empty on purpose, 2026-12-17: every decimal currently in draft.md traces to results/,
+# to a stated formula, or to a template field. Add entries here only when a new external
+# value enters the text, and say where it came from.

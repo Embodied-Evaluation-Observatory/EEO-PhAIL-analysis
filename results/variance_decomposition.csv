@@ -1,0 +1,19 @@
+pair,tau,naive_binomial,analytic_deff,cluster_bootstrap
+openpi vs groot,30,0.38,0.23,0.265
+openpi vs groot,60,0.55,0.22,0.225
+openpi vs groot,120,0.37,0.145,0.135
+openpi vs act,30,0.135,0.07,0.06
+openpi vs act,60,0.445,0.205,0.195
+openpi vs act,120,0.58,0.33,0.325
+openpi vs smolvla,30,1.0,1.0,1.0
+openpi vs smolvla,60,1.0,1.0,1.0
+openpi vs smolvla,120,1.0,1.0,1.0
+groot vs act,30,0.46,0.29,0.285
+groot vs act,60,0.17,0.055,0.05
+groot vs act,120,0.24,0.075,0.07
+groot vs smolvla,30,1.0,1.0,1.0
+groot vs smolvla,60,1.0,1.0,1.0
+groot vs smolvla,120,1.0,1.0,1.0
+act vs smolvla,30,1.0,1.0,1.0
+act vs smolvla,60,1.0,1.0,1.0
+act vs smolvla,120,1.0,1.0,1.0
