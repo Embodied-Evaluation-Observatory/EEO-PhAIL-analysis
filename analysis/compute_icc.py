@@ -37,6 +37,22 @@ for (m, o), g in d.groupby(['model', 'object']):
                          n_eff_episodes=round(N / deff / n0, 3),
                          deff_ratio=round(N / (N / deff), 2)))
 ph = pd.DataFrame(rows)
+
+# Guard: the item-clock rate cannot fall as tau grows. A flat step is legitimate --
+# it means no successful placement fell inside that window -- but a decrease means a
+# row was mis-assembled, which no printed table would catch (check_numbers.py only
+# asks whether a printed number traces back to results/, not whether results/ is
+# internally consistent).
+wide = ph.pivot_table(index=['model', 'object'], columns='tau', values='p_hat')
+bad = [(m, o, [wide.loc[(m, o), 30], wide.loc[(m, o), 60], wide.loc[(m, o), 120]])
+       for (m, o) in wide.index
+       if not wide.loc[(m, o), 30] <= wide.loc[(m, o), 60] <= wide.loc[(m, o), 120]]
+if bad:
+    raise SystemExit(f"item-clock rate decreases with tau in {len(bad)} cell(s): {bad}")
+flat = [(m, o) for (m, o) in wide.index if wide.loc[(m, o), 60] == wide.loc[(m, o), 120]]
+print(f"monotone guard: {len(wide)} cells non-decreasing in tau; "
+      f"{len(flat)} flat between 60 s and 120 s {flat}")
+
 ph.to_csv(f'{OUT}/phail_icc.csv', index=False)
 
 # same estimator restricted to episodes with reviewed manual annotations

@@ -28,7 +28,7 @@ The build is deterministic: seeds are fixed in the scripts, `PYTHONHASHSEED=0` i
 |---|---|
 | `analysis/phail_episodes.csv` | one row per PhAIL v1.0 episode: cell (model × object), item count, operator success count, per-item placement timestamps, census duration. 594 episodes, 16 cells. |
 | `data/robotwin_appendixK.csv`, `data/robotwin_appendixL.csv` | the per-task tables of RoboTwin 2.0 (arXiv:2506.18088), appendices K and L, transcribed at the 1 % resolution they are published at. |
-| `data/eeo-2026-11-30/attempts.csv` | the EEO release of 2026-11-30, used only for the cross-benchmark ICC in §4.2; `checksums.txt` beside it is the release's own manifest. |
+| `data/eeo-2026-11-30/attempts.csv` | the EEO release of 2026-11-30, used only for the cross-benchmark ICC of §4.4; `checksums.txt` beside it is the release's own manifest. |
 
 `phail_episodes.csv` is derived from the PhAIL v1.0 metadata mirror (174 MB of JSON sidecars; no parquet, no video) by `analysis/build_dataset.py`. That mirror is **not** vendored here — it is large and it belongs to the PhAIL authors. The derived per-episode table, which is what every statistic in the paper is computed from, is vendored, so the paper reproduces without the mirror. To rebuild the table from scratch, point `build_dataset.py` at a checkout of `github.com/Positronic-Robotics/phail-paper` plus the metadata mirror.
 
@@ -45,9 +45,9 @@ No robot was run and no policy was retrained for any number in this package.
 | `discernibility.py` | `results/discernibility.csv` (200 trials × 6 pairs × 5 budgets, 50 permutations) |
 | `clock_estimand.py` | `results/clock_icc.csv`, `pooled_rho.csv`, `discernibility_clock.csv` — the four estimands of §3.3 |
 | `ks_resolution.py` | `results/ks_type1_b999.csv`, `discernibility_b999.csv` — the same experiments at B = 999; source of Table 5's KS column and Table 7's second KS row |
-| `budget.py` | `results/budget.csv` — the planning rule of §4.3 |
+| `budget.py` | `results/budget.csv` — the planning rule of §4.6 |
 | `robotwin_icc.py` | `results/robotwin_task_icc.csv`, `robotwin_summary.csv` — the trial-in-task ICC of §5.1 |
-| `eeo_estimand.py` | `results/eeo_icc.csv`, `eeo_overdispersion.csv`, `eeo_session_icc.csv`, `eeo_simulation.csv` — §4.2 |
+| `eeo_estimand.py` | `results/eeo_icc.csv` — the cross-benchmark ICC of §4.4. The same script also writes `eeo_overdispersion.csv`, `eeo_session_icc.csv` and `eeo_simulation.csv`, three checks the paper no longer cites (they belong to the errata record of 2026-12-06); they are kept here so the record stays recomputable, not because a section prints them |
 | `check_numbers.py` | nothing; exits non-zero if a number printed in `paper/draft.md` does not trace to `results/` (`--strict` for the build) |
 | `tables.py` | `paper/effective-sample-size.md` |
 | `make_figures.py` | `figures/fig1`–`fig4` at 300 dpi |
