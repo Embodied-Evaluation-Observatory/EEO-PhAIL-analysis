@@ -66,16 +66,21 @@ Code: Apache-2.0 (`LICENSE-APACHE-2.0.txt`). Data, tables and figures: CC BY 4.0
 
 ## Citing
 
-If you use the package, cite the paper; if you use the reporting rules, cite the standard:
+If you use the package, cite the paper; if you use the reporting rules, cite the standard; the archived reproduction snapshot carries its own DOI:
 
 ```
 Li, Z. From Trial Counts to Evidence: Effective Sample Sizes and a Reporting
-Standard for Real-Robot VLA Benchmarks. 2026. arXiv:XXXX.XXXXX
+Standard for Real-Robot VLA Benchmarks. 2026. arXiv:2612.41997
 ```
 
 ```
 EEO-ERS 0.10.0-draft, Embodied Evaluation Observatory Reporting Standard.
 DOI 10.5281/zenodo.25322878 (concept DOI 10.5281/zenodo.24982254)
+```
+
+```
+EEO-PhAIL-analysis reproduction snapshot (arxiv-2612.41997v1), Embodied Evaluation Observatory.
+DOI 10.5281/zenodo.25756728 (concept DOI 10.5281/zenodo.25756727), anchored to commit b3922fc4be5d0ce25385a3bb3ee05f796aaf6988; the DOI covers that commit only.
 ```
 
 Issues and disagreements about a number are welcome as issues; a diff that moves a published digit is the fastest way to be taken seriously.
